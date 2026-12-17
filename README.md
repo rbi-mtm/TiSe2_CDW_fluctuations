@@ -2,7 +2,7 @@
 
 Data and code for reproducing the results of the study of charge density wave (CDW) fluctuations in monolayer TiSe<sub>2</sub>:
 
-> L. Benić, D. Novko, I. Lončarić, *Fluctuation-driven multi-step charge density wave melting in monolayer TiSe<sub>2</sub>*, [arXiv:2604.20355](https://arxiv.org/abs/2604.20355).
+> L. Benić, D. Novko, I. Lončarić, *Fluctuation-driven multi-step charge density wave melting in monolayer TiSe<sub>2</sub>*, Nano Lett., [doi:10.1021/acs.nanolett.6c05073](https://doi.org/10.1021/acs.nanolett.6c05073).
 
 The same material is archived on Zenodo: [10.5281/zenodo.24517322](https://doi.org/10.5281/zenodo.24517322).
 

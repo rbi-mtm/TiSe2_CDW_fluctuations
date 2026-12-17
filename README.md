@@ -91,34 +91,16 @@ If you use this data or code, please cite the paper:
 
 ```bibtex
 @article{10.1021/acs.nanolett.6c05073,
-    author = {Benić, Luka and Novko, Dino and Lončarić, Ivor},
-    title = {Fluctuation-Driven
-Multistep Charge Density Wave Melting
-in Monolayer TiSe2},
-    journal = {Nano Letters},
-    year = {2026},
-    month = {12},
-    abstract = {The exact microscopic
-origin, symmetry, and thermal melting
-mechanism
-of the charge density wave (CDW) phase in TiSe2 remain
-intensely debated, particularly regarding chiral structural order
-and multistep phase transitions. Using large-scale molecular dynamics
-driven by an accurate machine-learning interatomic potential, we resolve
-the finite-temperature structural dynamics of monolayer TiSe2. We demonstrate that CDW melting deviates from conventional mean-field
-second-order behavior, undergoing a two-step process characterized
-by an extended fluctuation region (200–250 K) with proliferating
-domain walls, phase decoherence, component-selective melting, and
-an overdamped soft optical phonon. Furthermore, anisotropic long-wavelength
-thermal fluctuations spontaneously stabilize an asymmetric 3Q CDW order with P1 symmetry. These findings
-provide a unified microscopic framework for fluctuation-driven transitions
-in 2D quantum materials, demonstrating that the complex CDW physics
-of TiSe2 is captured entirely via nonperturbative electron–phonon
-and phonon–phonon interactions.},
-    issn = {1530-6984},
-    doi = {10.1021/acs.nanolett.6c05073},
-    url = {https://doi.org/10.1021/acs.nanolett.6c05073},
-    eprint = {https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c05073/69508373/acs.nanolett.6c05073.pdf},
+  author   = {Benić, Luka and Novko, Dino and Lončarić, Ivor},
+  title    = {Fluctuation-Driven Multistep Charge Density Wave Melting in Monolayer TiSe2},
+  journal  = {Nano Letters},
+  year     = {2026},
+  month    = {12},
+  abstract = {The exact microscopic origin, symmetry, and thermal melting mechanism of the charge density wave (CDW) phase in TiSe2 remain intensely debated, particularly regarding chiral structural order and multistep phase transitions. Using large-scale molecular dynamics driven by an accurate machine-learning interatomic potential, we resolve the finite-temperature structural dynamics of monolayer TiSe2. We demonstrate that CDW melting deviates from conventional mean-field second-order behavior, undergoing a two-step process characterized by an extended fluctuation region (200–250 K) with proliferating domain walls, phase decoherence, component-selective melting, and an overdamped soft optical phonon. Furthermore, anisotropic long-wavelength thermal fluctuations spontaneously stabilize an asymmetric 3Q CDW order with P1 symmetry. These findings provide a unified microscopic framework for fluctuation-driven transitions in 2D quantum materials, demonstrating that the complex CDW physics of TiSe2 is captured entirely via nonperturbative electron–phonon and phonon–phonon interactions.},
+  issn     = {1530-6984},
+  doi      = {10.1021/acs.nanolett.6c05073},
+  url      = {https://doi.org/10.1021/acs.nanolett.6c05073},
+  eprint   = {https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c05073/69508373/acs.nanolett.6c05073.pdf}
 }
 ```
 

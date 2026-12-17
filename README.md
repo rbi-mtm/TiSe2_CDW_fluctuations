@@ -2,7 +2,7 @@
 
 Data and code for reproducing the results of the study of charge density wave (CDW) fluctuations in monolayer TiSe<sub>2</sub>:
 
-> L. Benić, D. Novko, I. Lončarić, *Fluctuation-driven multi-step charge density wave melting in monolayer TiSe<sub>2</sub>*, Nano Lett., [doi:10.1021/acs.nanolett.6c05073](https://doi.org/10.1021/acs.nanolett.6c05073).
+> L. Benić, D. Novko, I. Lončarić, *Fluctuation-Driven Multistep Charge Density Wave Melting in Monolayer TiSe<sub>2</sub>*, Nano Lett. (2026), [doi:10.1021/acs.nanolett.6c05073](https://doi.org/10.1021/acs.nanolett.6c05073).
 
 The same material is archived on Zenodo: [10.5281/zenodo.24517322](https://doi.org/10.5281/zenodo.24517322).
 
@@ -83,6 +83,23 @@ All paths in the codes are relative, so the codes in the root are run from the r
 - **VASP inputs.** The `KPOINTS` and `POSCAR` files in `dft_dataset/` are given for the unit cell structure, and they are changed according to the supercell that is used. The `POTCAR` file is not included, since VASP pseudopotentials cannot be redistributed; it has to be generated from your own VASP installation using the PAW_PBE Se (06Sep2000) and PAW_PBE Ti (08Apr2002) potentials, in the order Se, Ti as in the `POSCAR` file.
 - **Training scripts.** The `PYPATH` variable in the training scripts in `mace_model/` and `mace_model_r2scan/` has to be changed to the path of your own MACE installation.
 
-## Citation
+## How to cite
 
-If you use this data or code, please cite the paper above and the Zenodo record [10.5281/zenodo.24517322](https://doi.org/10.5281/zenodo.24517322).
+If you use this data or code, please cite the paper:
+
+> L. Benić, D. Novko, I. Lončarić, *Fluctuation-Driven Multistep Charge Density Wave Melting in Monolayer TiSe<sub>2</sub>*, Nano Lett. (2026), [doi:10.1021/acs.nanolett.6c05073](https://doi.org/10.1021/acs.nanolett.6c05073).
+
+```bibtex
+@article{Benic2026,
+  title     = {Fluctuation-Driven Multistep Charge Density Wave Melting in Monolayer {TiSe$_2$}},
+  author    = {Beni{\'c}, Luka and Novko, Dino and Lon{\v{c}}ari{\'c}, Ivor},
+  journal   = {Nano Letters},
+  year      = {2026},
+  publisher = {American Chemical Society},
+  issn      = {1530-6984},
+  doi       = {10.1021/acs.nanolett.6c05073},
+  url       = {https://doi.org/10.1021/acs.nanolett.6c05073}
+}
+```
+
+Please also cite the Zenodo record [10.5281/zenodo.24517322](https://doi.org/10.5281/zenodo.24517322).
